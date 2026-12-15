@@ -1,0 +1,9 @@
+@startuml class_diagram
+
+title Example Class Diagram
+
+class ExampleClass {
+    +exampleMethod()
+}
+
+@enduml
