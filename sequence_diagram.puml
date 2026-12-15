@@ -1,0 +1,5 @@
+@startuml sequence_diagram
+title Example Sequence Diagram
+Alice -> Bob: Hello Bob, how are you?
+Bob --> Alice: I am good, thanks!
+@enduml
