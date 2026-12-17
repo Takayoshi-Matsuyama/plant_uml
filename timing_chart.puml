@@ -4,20 +4,24 @@ clock "Clock Signal" as ClSig with period 25
 robust "Robust Signal" as RobSig
 concise "Concise Signal" as ConSig
 binary "Binary Signal" as BSig
+analog "Analog Signal" as ASig
 
 @0
 RobSig is State0
 ConSig is Idle
 BSig is low
+ASig is 0
 
 @50
 RobSig is State1
 ConSig is Active
 BSig is high
+ASig is 1
 
 @100
 RobSig is State2
 ConSig is Idle
 BSig is low
+ASig is 0
 
 @enduml
